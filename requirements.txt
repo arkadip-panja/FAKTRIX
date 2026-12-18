@@ -1,0 +1,23 @@
+# Core Data & Classical ML
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+scipy>=1.11.0
+joblib>=1.3.2
+nltk>=3.8.1
+
+# Deep Learning & Transformer Fine-Tuning (Optional for Tier 3 DistilBERT)
+torch>=2.2.0
+transformers>=4.40.0
+datasets>=2.18.0
+accelerate>=0.29.0
+
+# Backend API & Frontend UI
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+streamlit>=1.34.0
+requests>=2.31.0
+
+# Testing
+pytest>=8.1.0

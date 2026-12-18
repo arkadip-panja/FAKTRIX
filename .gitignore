@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ML artifacts & large datasets
+models/*.joblib
+models/*.pkl
+models/*.pt
+models/*.safetensors
+models/distilbert_faktrix/
+data/WELFake_Dataset.csv
+data/True.csv
+data/Fake.csv
+*.csv.gz
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
